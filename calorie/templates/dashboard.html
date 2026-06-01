@@ -1,0 +1,15 @@
+<h2>Dashboard</h2>
+
+<p>Required Calories: {{ required }}</p>
+<p>Consumed Calories: {{ consumed }}</p>
+
+<a href="/add-food/">Add Food</a>
+<a href="/profile/">Profile</a>
+<a href="/logout/">Logout</a>
+
+<h3>Today's Food</h3>
+<ul>
+  {% for food in foods %}
+    <li>{{ food.item_name }} - {{ food.calories }}</li>
+  {% endfor %}
+</ul>

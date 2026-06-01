@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+
+<h2>User Profile</h2>
+
+<form method="post">
+    {% csrf_token %}
+    
+    <label>Age:</label><br>
+    {{ form.age }}<br><br>
+
+    <label>Gender:</label><br>
+    {{ form.gender }}<br><br>
+
+    <label>Height (cm):</label><br>
+    {{ form.height }}<br><br>
+
+    <label>Weight (kg):</label><br>
+    {{ form.weight }}<br><br>
+
+    <button type="submit">Save Profile</button>
+</form>
+
+<br>
+<a href="/dashboard/">Back to Dashboard</a>
+
+</body>
+</html>

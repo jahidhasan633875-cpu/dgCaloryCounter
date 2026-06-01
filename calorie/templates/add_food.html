@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Food</title>
+</head>
+<body>
+
+<h2>Add Food Entry</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Food Item:</label><br>
+    {{ form.item_name }}<br><br>
+
+    <label>Calories:</label><br>
+    {{ form.calories }}<br><br>
+
+    <button type="submit">Add</button>
+</form>
+
+<br>
+<a href="/dashboard/">Back to Dashboard</a>
+
+</body>
+</html>
